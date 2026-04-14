@@ -1,0 +1,9 @@
+---
+- name: PB-01-Connectivity Test
+  hosts: all
+
+  tasks:
+  - name: Connectivity Test
+    ping:
+  - name: "Print Out"
+    debug: msg="Do a Ping Test and Print Out"   

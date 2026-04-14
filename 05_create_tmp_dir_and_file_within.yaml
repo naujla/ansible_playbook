@@ -1,0 +1,32 @@
+# https://docs.ansible.com/projects/ansible-core/devel/collections/ansible/builtin/tempfile_module.html#ansible-collections-ansible-builtin-tempfile-module
+#
+#
+
+---
+- name: Copy File/Directory And Provide Prefix To Remote Server Tmp 
+  hosts: all
+
+  tasks:
+  - name: Create Directory In Tmp Folder Remotely
+    ansible.builtin.tempfile:
+      state: directory
+      prefix: narender
+      suffix: date
+    register: tempfolder_1
+
+  - name: Display The Name And Path Of The Directory
+    ansible.builtin.debug:
+      msg: "The temporary directory is: {{ tempfolder_1.path }}"
+
+  - name: Change file ownership, group and permissions
+    ansible.builtin.copy:
+      dest: "{{tempfolder_1.path}}/test.txt"
+      content: |
+        Welcome to {{ inventory_hostname }}
+        Managed by Ansible.
+      owner: root
+      group: root
+      mode: '0644'
+
+# back up creates new file. foo.conf will have the latest version.
+# check the url to explore more options.  

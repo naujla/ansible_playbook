@@ -1,0 +1,38 @@
+---
+- name: Install and Start Service
+  hosts: all
+  become: yes
+  tasks:
+  - name: Installing Nginx
+    yum:
+      name: nginx
+      state: present
+
+  - name: Starting The NGINX Service
+    service: 
+      name: nginx
+      state: started
+      enabled: true
+
+  - name: Stopping NGINX Service
+    service:
+      name: nginx
+      state: stopped
+      enabled: true
+
+  - name: Uninstalling Nginx
+    yum:
+      name: nginx
+      state: absent
+
+  - name: Remove Nginx configuration files
+    file:
+      path: "{{ item }}"
+      state: absent
+    loop:
+      - /etc/nginx
+      - /var/log/nginx
+      - /var/www/html/nginx
+
+
+# https://docs.ansible.com/projects/ansible-core/devel/collections/ansible/builtin/yum_repository_module.html#ansible-collections-ansible-builtin-yum-repository-module

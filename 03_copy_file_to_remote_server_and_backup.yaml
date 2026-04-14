@@ -1,0 +1,21 @@
+# https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/copy_module.html#ansible-collections-ansible-builtin-copy-module
+#
+#
+
+---
+- name: Copy File To Remote Server
+  hosts: all
+
+  tasks:
+  - name: Copy file with owner, permissions and  backup
+    ansible.builtin.copy:
+      src: /etc/ansible/playbooks/backupfile
+      dest: /home/ansible
+      owner: root
+      group: root
+      mode: '0644'
+      backup: yes
+
+
+# back up creates new file. foo.conf will have the latest version.
+# check the url to explore more options.  
