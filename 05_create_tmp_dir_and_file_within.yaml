@@ -24,8 +24,8 @@
       content: |
         Welcome to {{ inventory_hostname }}
         Managed by Ansible.
-      owner: root
-      group: root
+      owner: ansible
+      group: ansible
       mode: '0644'
 
 # back up creates new file. foo.conf will have the latest version.
