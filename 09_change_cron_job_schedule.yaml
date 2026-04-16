@@ -1,0 +1,19 @@
+## https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/shell_module.html#ansible-collections-ansible-builtin-shell-module
+
+---
+ - name: Create File, Change Permission and Run Shell CMD. Which Generate A New File. 
+   hosts: all
+
+   tasks:
+   - name: Run Cron Job Based on Time.
+     ansible.builtin.cron:
+       name: Run Job Remotely
+       minute: "0"
+       hour: "17"
+       day: "*"
+       month: "*"
+       weekday: "5"
+       job: "/home/ansible/test-shell.sh"
+
+# Run Job EveryFriday at 5. The File Name remain the same I have just copied the file and made changes to the file. 
+# crontab -l - Check the remote cron has be set up correctly. 

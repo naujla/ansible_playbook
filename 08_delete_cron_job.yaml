@@ -1,0 +1,17 @@
+# https://docs.ansible.com/projects/ansible-core/2.15/collections/ansible/builtin/cron_module.html#ansible-collections-ansible-builtin-cron-module
+#
+#
+## crontab -l 
+## The result will show you the name of the job mentioned below. 
+##Ansible: Run Job Remotely
+
+
+---
+ - name: Delete a remote job
+   hosts: all
+
+   tasks:
+   - name: 'Ensure an old job is no longer present. Removes any job that is prefixed by "#Ansible: an old job" from the crontab'
+     ansible.builtin.cron:
+       name: "Run Job Remotely"
+       state: absent

@@ -1,0 +1,15 @@
+## https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/shell_module.html#ansible-collections-ansible-builtin-shell-module
+
+---
+ - name: Create File, Change Permission and Run Shell CMD. Which Generate A New File. 
+   hosts: all
+
+   tasks:
+   - name: Run Cron Job Based on Time.
+     ansible.builtin.cron:
+       name: Run Job Remotely
+       minute: "1"
+       hour: "0"
+       job: "/home/ansible/test-shell.sh"
+
+# crontab -l - Check the remote cron has be set up correctly. 

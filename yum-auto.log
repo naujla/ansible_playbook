@@ -1,0 +1,392 @@
+Package                                     Arch   Version           Repository      Size
+Upgrading:
+ aardvark-dns                               x86_64 2:1.17.1-1.fc43   updates      2.3 MiB
+   replacing aardvark-dns                   x86_64 2:1.17.0-1.fc43   updates      2.4 MiB
+ bind-libs                                  x86_64 32:9.18.48-1.fc43 updates      3.6 MiB
+   replacing bind-libs                      x86_64 32:9.18.47-1.fc43 updates      3.6 MiB
+ bind-utils                                 x86_64 32:9.18.48-1.fc43 updates    665.2 KiB
+   replacing bind-utils                     x86_64 32:9.18.47-1.fc43 updates    665.2 KiB
+ cockpit                                    x86_64 360.1-1.fc43      updates     35.8 KiB
+   replacing cockpit                        x86_64 359-1.fc43        updates     35.8 KiB
+ cockpit-bridge                             noarch 360.1-1.fc43      updates      2.1 MiB
+   replacing cockpit-bridge                 noarch 359-1.fc43        updates      2.1 MiB
+ cockpit-networkmanager                     noarch 360.1-1.fc43      updates    871.5 KiB
+   replacing cockpit-networkmanager         noarch 359-1.fc43        updates    871.3 KiB
+ cockpit-packagekit                         noarch 360.1-1.fc43      updates    912.5 KiB
+   replacing cockpit-packagekit             noarch 359-1.fc43        updates    912.5 KiB
+ cockpit-selinux                            noarch 360.1-1.fc43      updates    446.0 KiB
+   replacing cockpit-selinux                noarch 359-1.fc43        updates    446.0 KiB
+ cockpit-storaged                           noarch 360.1-1.fc43      updates    851.5 KiB
+   replacing cockpit-storaged               noarch 359-1.fc43        updates    851.4 KiB
+ cockpit-system                             noarch 360.1-1.fc43      updates      3.1 MiB
+   replacing cockpit-system                 noarch 359-1.fc43        updates      3.1 MiB
+ cockpit-ws                                 x86_64 360.1-1.fc43      updates      1.9 MiB
+   replacing cockpit-ws                     x86_64 359-1.fc43        updates      1.9 MiB
+ cockpit-ws-selinux                         x86_64 360.1-1.fc43      updates     44.9 KiB
+   replacing cockpit-ws-selinux             x86_64 359-1.fc43        updates     44.9 KiB
+ fedora-release-common                      noarch 43-27             updates     20.6 KiB
+   replacing fedora-release-common          noarch 43-26             updates     20.5 KiB
+ fedora-release-identity-server             noarch 43-27             updates      2.1 KiB
+   replacing fedora-release-identity-server noarch 43-26             updates      2.1 KiB
+ fedora-release-server                      noarch 43-27             updates      0.0   B
+   replacing fedora-release-server          noarch 43-26             updates      0.0   B
+ fuse-common                                x86_64 3.16.2-6.fc43     updates     38.0   B
+   replacing fuse-common                    x86_64 3.16.2-5.fc42     anaconda    38.0   B
+ fuse3                                      x86_64 3.16.2-6.fc43     updates    121.7 KiB
+   replacing fuse3                          x86_64 3.16.2-5.fc42     anaconda   129.7 KiB
+ fuse3-libs                                 x86_64 3.16.2-6.fc43     updates    277.5 KiB
+   replacing fuse3-libs                     x86_64 3.16.2-5.fc42     anaconda   281.5 KiB
+ glib2                                      x86_64 2.86.5-1.fc43     updates     15.0 MiB
+   replacing glib2                          x86_64 2.86.4-2.fc43     updates     15.0 MiB
+ glibc                                      x86_64 2.42-11.fc43      updates      6.7 MiB
+   replacing glibc                          x86_64 2.42-10.fc43      updates      6.7 MiB
+ glibc-common                               x86_64 2.42-11.fc43      updates      1.0 MiB
+   replacing glibc-common                   x86_64 2.42-10.fc43      updates      1.0 MiB
+ glibc-gconv-extra                          x86_64 2.42-11.fc43      updates      7.2 MiB
+   replacing glibc-gconv-extra              x86_64 2.42-10.fc43      updates      7.2 MiB
+ glibc-langpack-en                          x86_64 2.42-11.fc43      updates      5.7 MiB
+   replacing glibc-langpack-en              x86_64 2.42-10.fc43      updates      5.7 MiB
+ grub2-common                               noarch 1:2.12-43.fc43    updates      6.1 MiB
+   replacing grub2-common                   noarch 1:2.12-42.fc43    updates      6.1 MiB
+ grub2-pc                                   x86_64 1:2.12-43.fc43    updates     31.0   B
+   replacing grub2-pc                       x86_64 1:2.12-42.fc43    updates     31.0   B
+ grub2-pc-modules                           noarch 1:2.12-43.fc43    updates      3.2 MiB
+   replacing grub2-pc-modules               noarch 1:2.12-42.fc43    updates      3.2 MiB
+ grub2-tools                                x86_64 1:2.12-43.fc43    updates      7.7 MiB
+   replacing grub2-tools                    x86_64 1:2.12-42.fc43    updates      7.7 MiB
+ grub2-tools-minimal                        x86_64 1:2.12-43.fc43    updates      3.0 MiB
+   replacing grub2-tools-minimal            x86_64 1:2.12-42.fc43    updates      3.0 MiB
+ libblkid                                   x86_64 2.41.4-7.fc43     updates    262.4 KiB
+   replacing libblkid                       x86_64 2.41.3-7.fc43     updates    262.4 KiB
+ libcap                                     x86_64 2.76-4.fc43       updates    209.1 KiB
+   replacing libcap                         x86_64 2.76-3.fc43       anaconda   209.1 KiB
+ libcap-ng                                  x86_64 0.9.3-1.fc43      updates     69.0 KiB
+   replacing libcap-ng                      x86_64 0.9.2-1.fc43      updates     65.0 KiB
+ libfdisk                                   x86_64 2.41.4-7.fc43     updates    380.4 KiB
+   replacing libfdisk                       x86_64 2.41.3-7.fc43     updates    380.4 KiB
+ liblastlog2                                x86_64 2.41.4-7.fc43     updates     33.9 KiB
+   replacing liblastlog2                    x86_64 2.41.3-7.fc43     updates     33.9 KiB
+ libmount                                   x86_64 2.41.4-7.fc43     updates    372.7 KiB
+   replacing libmount                       x86_64 2.41.3-7.fc43     updates    372.7 KiB
+ libsmartcols                               x86_64 2.41.4-7.fc43     updates    180.5 KiB
+   replacing libsmartcols                   x86_64 2.41.3-7.fc43     updates    180.5 KiB
+ libuuid                                    x86_64 2.41.4-7.fc43     updates     37.4 KiB
+   replacing libuuid                        x86_64 2.41.3-7.fc43     updates     37.4 KiB
+ podman                                     x86_64 5:5.8.2-1.fc43    updates     47.9 MiB
+   replacing podman                         x86_64 5:5.8.1-1.fc43    updates     47.9 MiB
+ python3-cryptography                       x86_64 46.0.7-1.fc43     updates      5.6 MiB
+   replacing python3-cryptography           x86_64 46.0.6-1.fc43     updates      5.6 MiB
+ selinux-policy                             noarch 43.6-1.fc43       updates     32.0 KiB
+   replacing selinux-policy                 noarch 43.4-2.fc43       updates     32.0 KiB
+ selinux-policy-targeted                    noarch 43.6-1.fc43       updates     18.6 MiB
+   replacing selinux-policy-targeted        noarch 43.4-2.fc43       updates     18.5 MiB
+ util-linux                                 x86_64 2.41.4-7.fc43     updates      3.5 MiB
+   replacing util-linux                     x86_64 2.41.3-7.fc43     updates      3.5 MiB
+ util-linux-core                            x86_64 2.41.4-7.fc43     updates      1.5 MiB
+   replacing util-linux-core                x86_64 2.41.3-7.fc43     updates      1.5 MiB
+Installing:
+ kernel                                     x86_64 6.19.12-200.fc43  updates      0.0   B
+Installing dependencies:
+ kernel-core                                x86_64 6.19.12-200.fc43  updates     98.0 MiB
+ kernel-modules                             x86_64 6.19.12-200.fc43  updates     96.5 MiB
+ kernel-modules-core                        x86_64 6.19.12-200.fc43  updates     70.7 MiB
+
+Transaction Summary:
+ Installing:         4 packages
+ Upgrading:         42 packages
+ Replacing:         42 packages
+
+[2026-04-16 05:57:16] Package                                     Arch   Version           Repository      Size
+[2026-04-16 05:57:16] Upgrading:
+[2026-04-16 05:57:16]  aardvark-dns                               x86_64 2:1.17.1-1.fc43   updates      2.3 MiB
+[2026-04-16 05:57:16]    replacing aardvark-dns                   x86_64 2:1.17.0-1.fc43   updates      2.4 MiB
+[2026-04-16 05:57:16]  bind-libs                                  x86_64 32:9.18.48-1.fc43 updates      3.6 MiB
+[2026-04-16 05:57:16]    replacing bind-libs                      x86_64 32:9.18.47-1.fc43 updates      3.6 MiB
+[2026-04-16 05:57:16]  bind-utils                                 x86_64 32:9.18.48-1.fc43 updates    665.2 KiB
+[2026-04-16 05:57:16]    replacing bind-utils                     x86_64 32:9.18.47-1.fc43 updates    665.2 KiB
+[2026-04-16 05:57:16]  cockpit                                    x86_64 360.1-1.fc43      updates     35.8 KiB
+[2026-04-16 05:57:16]    replacing cockpit                        x86_64 359-1.fc43        updates     35.8 KiB
+[2026-04-16 05:57:16]  cockpit-bridge                             noarch 360.1-1.fc43      updates      2.1 MiB
+[2026-04-16 05:57:16]    replacing cockpit-bridge                 noarch 359-1.fc43        updates      2.1 MiB
+[2026-04-16 05:57:16]  cockpit-networkmanager                     noarch 360.1-1.fc43      updates    871.5 KiB
+[2026-04-16 05:57:16]    replacing cockpit-networkmanager         noarch 359-1.fc43        updates    871.3 KiB
+[2026-04-16 05:57:16]  cockpit-packagekit                         noarch 360.1-1.fc43      updates    912.5 KiB
+[2026-04-16 05:57:16]    replacing cockpit-packagekit             noarch 359-1.fc43        updates    912.5 KiB
+[2026-04-16 05:57:16]  cockpit-selinux                            noarch 360.1-1.fc43      updates    446.0 KiB
+[2026-04-16 05:57:16]    replacing cockpit-selinux                noarch 359-1.fc43        updates    446.0 KiB
+[2026-04-16 05:57:16]  cockpit-storaged                           noarch 360.1-1.fc43      updates    851.5 KiB
+[2026-04-16 05:57:16]    replacing cockpit-storaged               noarch 359-1.fc43        updates    851.4 KiB
+[2026-04-16 05:57:16]  cockpit-system                             noarch 360.1-1.fc43      updates      3.1 MiB
+[2026-04-16 05:57:16]    replacing cockpit-system                 noarch 359-1.fc43        updates      3.1 MiB
+[2026-04-16 05:57:16]  cockpit-ws                                 x86_64 360.1-1.fc43      updates      1.9 MiB
+[2026-04-16 05:57:16]    replacing cockpit-ws                     x86_64 359-1.fc43        updates      1.9 MiB
+[2026-04-16 05:57:16]  cockpit-ws-selinux                         x86_64 360.1-1.fc43      updates     44.9 KiB
+[2026-04-16 05:57:16]    replacing cockpit-ws-selinux             x86_64 359-1.fc43        updates     44.9 KiB
+[2026-04-16 05:57:16]  fedora-release-common                      noarch 43-27             updates     20.6 KiB
+[2026-04-16 05:57:16]    replacing fedora-release-common          noarch 43-26             updates     20.5 KiB
+[2026-04-16 05:57:16]  fedora-release-identity-server             noarch 43-27             updates      2.1 KiB
+[2026-04-16 05:57:16]    replacing fedora-release-identity-server noarch 43-26             updates      2.1 KiB
+[2026-04-16 05:57:16]  fedora-release-server                      noarch 43-27             updates      0.0   B
+[2026-04-16 05:57:16]    replacing fedora-release-server          noarch 43-26             updates      0.0   B
+[2026-04-16 05:57:16]  fuse-common                                x86_64 3.16.2-6.fc43     updates     38.0   B
+[2026-04-16 05:57:16]    replacing fuse-common                    x86_64 3.16.2-5.fc42     anaconda    38.0   B
+[2026-04-16 05:57:16]  fuse3                                      x86_64 3.16.2-6.fc43     updates    121.7 KiB
+[2026-04-16 05:57:16]    replacing fuse3                          x86_64 3.16.2-5.fc42     anaconda   129.7 KiB
+[2026-04-16 05:57:16]  fuse3-libs                                 x86_64 3.16.2-6.fc43     updates    277.5 KiB
+[2026-04-16 05:57:16]    replacing fuse3-libs                     x86_64 3.16.2-5.fc42     anaconda   281.5 KiB
+[2026-04-16 05:57:16]  glib2                                      x86_64 2.86.5-1.fc43     updates     15.0 MiB
+[2026-04-16 05:57:16]    replacing glib2                          x86_64 2.86.4-2.fc43     updates     15.0 MiB
+[2026-04-16 05:57:16]  glibc                                      x86_64 2.42-11.fc43      updates      6.7 MiB
+[2026-04-16 05:57:16]    replacing glibc                          x86_64 2.42-10.fc43      updates      6.7 MiB
+[2026-04-16 05:57:16]  glibc-common                               x86_64 2.42-11.fc43      updates      1.0 MiB
+[2026-04-16 05:57:16]    replacing glibc-common                   x86_64 2.42-10.fc43      updates      1.0 MiB
+[2026-04-16 05:57:16]  glibc-gconv-extra                          x86_64 2.42-11.fc43      updates      7.2 MiB
+[2026-04-16 05:57:16]    replacing glibc-gconv-extra              x86_64 2.42-10.fc43      updates      7.2 MiB
+[2026-04-16 05:57:17]  glibc-langpack-en                          x86_64 2.42-11.fc43      updates      5.7 MiB
+[2026-04-16 05:57:17]    replacing glibc-langpack-en              x86_64 2.42-10.fc43      updates      5.7 MiB
+[2026-04-16 05:57:17]  grub2-common                               noarch 1:2.12-43.fc43    updates      6.1 MiB
+[2026-04-16 05:57:17]    replacing grub2-common                   noarch 1:2.12-42.fc43    updates      6.1 MiB
+[2026-04-16 05:57:17]  grub2-pc                                   x86_64 1:2.12-43.fc43    updates     31.0   B
+[2026-04-16 05:57:17]    replacing grub2-pc                       x86_64 1:2.12-42.fc43    updates     31.0   B
+[2026-04-16 05:57:17]  grub2-pc-modules                           noarch 1:2.12-43.fc43    updates      3.2 MiB
+[2026-04-16 05:57:17]    replacing grub2-pc-modules               noarch 1:2.12-42.fc43    updates      3.2 MiB
+[2026-04-16 05:57:17]  grub2-tools                                x86_64 1:2.12-43.fc43    updates      7.7 MiB
+[2026-04-16 05:57:17]    replacing grub2-tools                    x86_64 1:2.12-42.fc43    updates      7.7 MiB
+[2026-04-16 05:57:17]  grub2-tools-minimal                        x86_64 1:2.12-43.fc43    updates      3.0 MiB
+[2026-04-16 05:57:17]    replacing grub2-tools-minimal            x86_64 1:2.12-42.fc43    updates      3.0 MiB
+[2026-04-16 05:57:17]  libblkid                                   x86_64 2.41.4-7.fc43     updates    262.4 KiB
+[2026-04-16 05:57:17]    replacing libblkid                       x86_64 2.41.3-7.fc43     updates    262.4 KiB
+[2026-04-16 05:57:17]  libcap                                     x86_64 2.76-4.fc43       updates    209.1 KiB
+[2026-04-16 05:57:17]    replacing libcap                         x86_64 2.76-3.fc43       anaconda   209.1 KiB
+[2026-04-16 05:57:17]  libcap-ng                                  x86_64 0.9.3-1.fc43      updates     69.0 KiB
+[2026-04-16 05:57:17]    replacing libcap-ng                      x86_64 0.9.2-1.fc43      updates     65.0 KiB
+[2026-04-16 05:57:17]  libfdisk                                   x86_64 2.41.4-7.fc43     updates    380.4 KiB
+[2026-04-16 05:57:17]    replacing libfdisk                       x86_64 2.41.3-7.fc43     updates    380.4 KiB
+[2026-04-16 05:57:17]  liblastlog2                                x86_64 2.41.4-7.fc43     updates     33.9 KiB
+[2026-04-16 05:57:17]    replacing liblastlog2                    x86_64 2.41.3-7.fc43     updates     33.9 KiB
+[2026-04-16 05:57:17]  libmount                                   x86_64 2.41.4-7.fc43     updates    372.7 KiB
+[2026-04-16 05:57:17]    replacing libmount                       x86_64 2.41.3-7.fc43     updates    372.7 KiB
+[2026-04-16 05:57:17]  libsmartcols                               x86_64 2.41.4-7.fc43     updates    180.5 KiB
+[2026-04-16 05:57:17]    replacing libsmartcols                   x86_64 2.41.3-7.fc43     updates    180.5 KiB
+[2026-04-16 05:57:17]  libuuid                                    x86_64 2.41.4-7.fc43     updates     37.4 KiB
+[2026-04-16 05:57:17]    replacing libuuid                        x86_64 2.41.3-7.fc43     updates     37.4 KiB
+[2026-04-16 05:57:17]  podman                                     x86_64 5:5.8.2-1.fc43    updates     47.9 MiB
+[2026-04-16 05:57:17]    replacing podman                         x86_64 5:5.8.1-1.fc43    updates     47.9 MiB
+[2026-04-16 05:57:17]  python3-cryptography                       x86_64 46.0.7-1.fc43     updates      5.6 MiB
+[2026-04-16 05:57:17]    replacing python3-cryptography           x86_64 46.0.6-1.fc43     updates      5.6 MiB
+[2026-04-16 05:57:17]  selinux-policy                             noarch 43.6-1.fc43       updates     32.0 KiB
+[2026-04-16 05:57:17]    replacing selinux-policy                 noarch 43.4-2.fc43       updates     32.0 KiB
+[2026-04-16 05:57:17]  selinux-policy-targeted                    noarch 43.6-1.fc43       updates     18.6 MiB
+[2026-04-16 05:57:17]    replacing selinux-policy-targeted        noarch 43.4-2.fc43       updates     18.5 MiB
+[2026-04-16 05:57:17]  util-linux                                 x86_64 2.41.4-7.fc43     updates      3.5 MiB
+[2026-04-16 05:57:17]    replacing util-linux                     x86_64 2.41.3-7.fc43     updates      3.5 MiB
+[2026-04-16 05:57:17]  util-linux-core                            x86_64 2.41.4-7.fc43     updates      1.5 MiB
+[2026-04-16 05:57:17]    replacing util-linux-core                x86_64 2.41.3-7.fc43     updates      1.5 MiB
+[2026-04-16 05:57:17] Installing:
+[2026-04-16 05:57:17]  kernel                                     x86_64 6.19.12-200.fc43  updates      0.0   B
+[2026-04-16 05:57:17] Installing dependencies:
+[2026-04-16 05:57:17]  kernel-core                                x86_64 6.19.12-200.fc43  updates     98.0 MiB
+[2026-04-16 05:57:17]  kernel-modules                             x86_64 6.19.12-200.fc43  updates     96.5 MiB
+[2026-04-16 05:57:17]  kernel-modules-core                        x86_64 6.19.12-200.fc43  updates     70.7 MiB
+[2026-04-16 05:57:17] 
+[2026-04-16 05:57:17] Transaction Summary:
+[2026-04-16 05:57:17]  Installing:         4 packages
+[2026-04-16 05:57:17]  Upgrading:         42 packages
+[2026-04-16 05:57:17]  Replacing:         42 packages
+[2026-04-16 05:57:17] 
+[2026-04-16 05:57:49] Package                                     Arch   Version           Repository      Size
+[2026-04-16 05:57:49] Upgrading:
+[2026-04-16 05:57:49]  aardvark-dns                               x86_64 2:1.17.1-1.fc43   updates      2.3 MiB
+[2026-04-16 05:57:49]    replacing aardvark-dns                   x86_64 2:1.17.0-1.fc43   updates      2.4 MiB
+[2026-04-16 05:57:49]  bind-libs                                  x86_64 32:9.18.48-1.fc43 updates      3.6 MiB
+[2026-04-16 05:57:49]    replacing bind-libs                      x86_64 32:9.18.47-1.fc43 updates      3.6 MiB
+[2026-04-16 05:57:49]  bind-utils                                 x86_64 32:9.18.48-1.fc43 updates    665.2 KiB
+[2026-04-16 05:57:49]    replacing bind-utils                     x86_64 32:9.18.47-1.fc43 updates    665.2 KiB
+[2026-04-16 05:57:49]  cockpit                                    x86_64 360.1-1.fc43      updates     35.8 KiB
+[2026-04-16 05:57:49]    replacing cockpit                        x86_64 359-1.fc43        updates     35.8 KiB
+[2026-04-16 05:57:49]  cockpit-bridge                             noarch 360.1-1.fc43      updates      2.1 MiB
+[2026-04-16 05:57:49]    replacing cockpit-bridge                 noarch 359-1.fc43        updates      2.1 MiB
+[2026-04-16 05:57:49]  cockpit-networkmanager                     noarch 360.1-1.fc43      updates    871.5 KiB
+[2026-04-16 05:57:49]    replacing cockpit-networkmanager         noarch 359-1.fc43        updates    871.3 KiB
+[2026-04-16 05:57:49]  cockpit-packagekit                         noarch 360.1-1.fc43      updates    912.5 KiB
+[2026-04-16 05:57:49]    replacing cockpit-packagekit             noarch 359-1.fc43        updates    912.5 KiB
+[2026-04-16 05:57:49]  cockpit-selinux                            noarch 360.1-1.fc43      updates    446.0 KiB
+[2026-04-16 05:57:49]    replacing cockpit-selinux                noarch 359-1.fc43        updates    446.0 KiB
+[2026-04-16 05:57:49]  cockpit-storaged                           noarch 360.1-1.fc43      updates    851.5 KiB
+[2026-04-16 05:57:49]    replacing cockpit-storaged               noarch 359-1.fc43        updates    851.4 KiB
+[2026-04-16 05:57:49]  cockpit-system                             noarch 360.1-1.fc43      updates      3.1 MiB
+[2026-04-16 05:57:49]    replacing cockpit-system                 noarch 359-1.fc43        updates      3.1 MiB
+[2026-04-16 05:57:49]  cockpit-ws                                 x86_64 360.1-1.fc43      updates      1.9 MiB
+[2026-04-16 05:57:49]    replacing cockpit-ws                     x86_64 359-1.fc43        updates      1.9 MiB
+[2026-04-16 05:57:49]  cockpit-ws-selinux                         x86_64 360.1-1.fc43      updates     44.9 KiB
+[2026-04-16 05:57:49]    replacing cockpit-ws-selinux             x86_64 359-1.fc43        updates     44.9 KiB
+[2026-04-16 05:57:49]  fedora-release-common                      noarch 43-27             updates     20.6 KiB
+[2026-04-16 05:57:49]    replacing fedora-release-common          noarch 43-26             updates     20.5 KiB
+[2026-04-16 05:57:49]  fedora-release-identity-server             noarch 43-27             updates      2.1 KiB
+[2026-04-16 05:57:49]    replacing fedora-release-identity-server noarch 43-26             updates      2.1 KiB
+[2026-04-16 05:57:49]  fedora-release-server                      noarch 43-27             updates      0.0   B
+[2026-04-16 05:57:49]    replacing fedora-release-server          noarch 43-26             updates      0.0   B
+[2026-04-16 05:57:49]  fuse-common                                x86_64 3.16.2-6.fc43     updates     38.0   B
+[2026-04-16 05:57:49]    replacing fuse-common                    x86_64 3.16.2-5.fc42     anaconda    38.0   B
+[2026-04-16 05:57:49]  fuse3                                      x86_64 3.16.2-6.fc43     updates    121.7 KiB
+[2026-04-16 05:57:49]    replacing fuse3                          x86_64 3.16.2-5.fc42     anaconda   129.7 KiB
+[2026-04-16 05:57:49]  fuse3-libs                                 x86_64 3.16.2-6.fc43     updates    277.5 KiB
+[2026-04-16 05:57:49]    replacing fuse3-libs                     x86_64 3.16.2-5.fc42     anaconda   281.5 KiB
+[2026-04-16 05:57:49]  glib2                                      x86_64 2.86.5-1.fc43     updates     15.0 MiB
+[2026-04-16 05:57:49]    replacing glib2                          x86_64 2.86.4-2.fc43     updates     15.0 MiB
+[2026-04-16 05:57:49]  glibc                                      x86_64 2.42-11.fc43      updates      6.7 MiB
+[2026-04-16 05:57:49]    replacing glibc                          x86_64 2.42-10.fc43      updates      6.7 MiB
+[2026-04-16 05:57:49]  glibc-common                               x86_64 2.42-11.fc43      updates      1.0 MiB
+[2026-04-16 05:57:49]    replacing glibc-common                   x86_64 2.42-10.fc43      updates      1.0 MiB
+[2026-04-16 05:57:49]  glibc-gconv-extra                          x86_64 2.42-11.fc43      updates      7.2 MiB
+[2026-04-16 05:57:49]    replacing glibc-gconv-extra              x86_64 2.42-10.fc43      updates      7.2 MiB
+[2026-04-16 05:57:51]  glibc-langpack-en                          x86_64 2.42-11.fc43      updates      5.7 MiB
+[2026-04-16 05:57:51]    replacing glibc-langpack-en              x86_64 2.42-10.fc43      updates      5.7 MiB
+[2026-04-16 05:57:51]  grub2-common                               noarch 1:2.12-43.fc43    updates      6.1 MiB
+[2026-04-16 05:57:51]    replacing grub2-common                   noarch 1:2.12-42.fc43    updates      6.1 MiB
+[2026-04-16 05:57:51]  grub2-pc                                   x86_64 1:2.12-43.fc43    updates     31.0   B
+[2026-04-16 05:57:51]    replacing grub2-pc                       x86_64 1:2.12-42.fc43    updates     31.0   B
+[2026-04-16 05:57:51]  grub2-pc-modules                           noarch 1:2.12-43.fc43    updates      3.2 MiB
+[2026-04-16 05:57:51]    replacing grub2-pc-modules               noarch 1:2.12-42.fc43    updates      3.2 MiB
+[2026-04-16 05:57:51]  grub2-tools                                x86_64 1:2.12-43.fc43    updates      7.7 MiB
+[2026-04-16 05:57:51]    replacing grub2-tools                    x86_64 1:2.12-42.fc43    updates      7.7 MiB
+[2026-04-16 05:57:51]  grub2-tools-minimal                        x86_64 1:2.12-43.fc43    updates      3.0 MiB
+[2026-04-16 05:57:51]    replacing grub2-tools-minimal            x86_64 1:2.12-42.fc43    updates      3.0 MiB
+[2026-04-16 05:57:51]  libblkid                                   x86_64 2.41.4-7.fc43     updates    262.4 KiB
+[2026-04-16 05:57:51]    replacing libblkid                       x86_64 2.41.3-7.fc43     updates    262.4 KiB
+[2026-04-16 05:57:51]  libcap                                     x86_64 2.76-4.fc43       updates    209.1 KiB
+[2026-04-16 05:57:51]    replacing libcap                         x86_64 2.76-3.fc43       anaconda   209.1 KiB
+[2026-04-16 05:57:51]  libcap-ng                                  x86_64 0.9.3-1.fc43      updates     69.0 KiB
+[2026-04-16 05:57:51]    replacing libcap-ng                      x86_64 0.9.2-1.fc43      updates     65.0 KiB
+[2026-04-16 05:57:51]  libfdisk                                   x86_64 2.41.4-7.fc43     updates    380.4 KiB
+[2026-04-16 05:57:51]    replacing libfdisk                       x86_64 2.41.3-7.fc43     updates    380.4 KiB
+[2026-04-16 05:57:51]  liblastlog2                                x86_64 2.41.4-7.fc43     updates     33.9 KiB
+[2026-04-16 05:57:51]    replacing liblastlog2                    x86_64 2.41.3-7.fc43     updates     33.9 KiB
+[2026-04-16 05:57:51]  libmount                                   x86_64 2.41.4-7.fc43     updates    372.7 KiB
+[2026-04-16 05:57:51]    replacing libmount                       x86_64 2.41.3-7.fc43     updates    372.7 KiB
+[2026-04-16 05:57:51]  libsmartcols                               x86_64 2.41.4-7.fc43     updates    180.5 KiB
+[2026-04-16 05:57:51]    replacing libsmartcols                   x86_64 2.41.3-7.fc43     updates    180.5 KiB
+[2026-04-16 05:57:51]  libuuid                                    x86_64 2.41.4-7.fc43     updates     37.4 KiB
+[2026-04-16 05:57:51]    replacing libuuid                        x86_64 2.41.3-7.fc43     updates     37.4 KiB
+[2026-04-16 05:57:51]  podman                                     x86_64 5:5.8.2-1.fc43    updates     47.9 MiB
+[2026-04-16 05:57:51]    replacing podman                         x86_64 5:5.8.1-1.fc43    updates     47.9 MiB
+[2026-04-16 05:57:51]  python3-cryptography                       x86_64 46.0.7-1.fc43     updates      5.6 MiB
+[2026-04-16 05:57:51]    replacing python3-cryptography           x86_64 46.0.6-1.fc43     updates      5.6 MiB
+[2026-04-16 05:57:51]  selinux-policy                             noarch 43.6-1.fc43       updates     32.0 KiB
+[2026-04-16 05:57:51]    replacing selinux-policy                 noarch 43.4-2.fc43       updates     32.0 KiB
+[2026-04-16 05:57:51]  selinux-policy-targeted                    noarch 43.6-1.fc43       updates     18.6 MiB
+[2026-04-16 05:57:51]    replacing selinux-policy-targeted        noarch 43.4-2.fc43       updates     18.5 MiB
+[2026-04-16 05:57:51]  util-linux                                 x86_64 2.41.4-7.fc43     updates      3.5 MiB
+[2026-04-16 05:57:51]    replacing util-linux                     x86_64 2.41.3-7.fc43     updates      3.5 MiB
+[2026-04-16 05:57:51]  util-linux-core                            x86_64 2.41.4-7.fc43     updates      1.5 MiB
+[2026-04-16 05:57:51]    replacing util-linux-core                x86_64 2.41.3-7.fc43     updates      1.5 MiB
+[2026-04-16 05:57:51] Installing:
+[2026-04-16 05:57:51]  kernel                                     x86_64 6.19.12-200.fc43  updates      0.0   B
+[2026-04-16 05:57:51] Installing dependencies:
+[2026-04-16 05:57:51]  kernel-core                                x86_64 6.19.12-200.fc43  updates     98.0 MiB
+[2026-04-16 05:57:51]  kernel-modules                             x86_64 6.19.12-200.fc43  updates     96.5 MiB
+[2026-04-16 05:57:51]  kernel-modules-core                        x86_64 6.19.12-200.fc43  updates     70.7 MiB
+[2026-04-16 05:57:51] 
+[2026-04-16 05:57:51] Transaction Summary:
+[2026-04-16 05:57:51]  Installing:         4 packages
+[2026-04-16 05:57:51]  Upgrading:         42 packages
+[2026-04-16 05:57:51]  Replacing:         42 packages
+[2026-04-16 05:57:51] 
+[2026-04-16 05:58:29] Package                                     Arch   Version           Repository      Size
+[2026-04-16 05:58:29] Upgrading:
+[2026-04-16 05:58:29]  aardvark-dns                               x86_64 2:1.17.1-1.fc43   updates      2.3 MiB
+[2026-04-16 05:58:29]    replacing aardvark-dns                   x86_64 2:1.17.0-1.fc43   updates      2.4 MiB
+[2026-04-16 05:58:29]  bind-libs                                  x86_64 32:9.18.48-1.fc43 updates      3.6 MiB
+[2026-04-16 05:58:29]    replacing bind-libs                      x86_64 32:9.18.47-1.fc43 updates      3.6 MiB
+[2026-04-16 05:58:29]  bind-utils                                 x86_64 32:9.18.48-1.fc43 updates    665.2 KiB
+[2026-04-16 05:58:29]    replacing bind-utils                     x86_64 32:9.18.47-1.fc43 updates    665.2 KiB
+[2026-04-16 05:58:29]  cockpit                                    x86_64 360.1-1.fc43      updates     35.8 KiB
+[2026-04-16 05:58:29]    replacing cockpit                        x86_64 359-1.fc43        updates     35.8 KiB
+[2026-04-16 05:58:29]  cockpit-bridge                             noarch 360.1-1.fc43      updates      2.1 MiB
+[2026-04-16 05:58:29]    replacing cockpit-bridge                 noarch 359-1.fc43        updates      2.1 MiB
+[2026-04-16 05:58:29]  cockpit-networkmanager                     noarch 360.1-1.fc43      updates    871.5 KiB
+[2026-04-16 05:58:29]    replacing cockpit-networkmanager         noarch 359-1.fc43        updates    871.3 KiB
+[2026-04-16 05:58:29]  cockpit-packagekit                         noarch 360.1-1.fc43      updates    912.5 KiB
+[2026-04-16 05:58:29]    replacing cockpit-packagekit             noarch 359-1.fc43        updates    912.5 KiB
+[2026-04-16 05:58:29]  cockpit-selinux                            noarch 360.1-1.fc43      updates    446.0 KiB
+[2026-04-16 05:58:29]    replacing cockpit-selinux                noarch 359-1.fc43        updates    446.0 KiB
+[2026-04-16 05:58:29]  cockpit-storaged                           noarch 360.1-1.fc43      updates    851.5 KiB
+[2026-04-16 05:58:29]    replacing cockpit-storaged               noarch 359-1.fc43        updates    851.4 KiB
+[2026-04-16 05:58:29]  cockpit-system                             noarch 360.1-1.fc43      updates      3.1 MiB
+[2026-04-16 05:58:29]    replacing cockpit-system                 noarch 359-1.fc43        updates      3.1 MiB
+[2026-04-16 05:58:29]  cockpit-ws                                 x86_64 360.1-1.fc43      updates      1.9 MiB
+[2026-04-16 05:58:29]    replacing cockpit-ws                     x86_64 359-1.fc43        updates      1.9 MiB
+[2026-04-16 05:58:29]  cockpit-ws-selinux                         x86_64 360.1-1.fc43      updates     44.9 KiB
+[2026-04-16 05:58:29]    replacing cockpit-ws-selinux             x86_64 359-1.fc43        updates     44.9 KiB
+[2026-04-16 05:58:29]  fedora-release-common                      noarch 43-27             updates     20.6 KiB
+[2026-04-16 05:58:29]    replacing fedora-release-common          noarch 43-26             updates     20.5 KiB
+[2026-04-16 05:58:29]  fedora-release-identity-server             noarch 43-27             updates      2.1 KiB
+[2026-04-16 05:58:29]    replacing fedora-release-identity-server noarch 43-26             updates      2.1 KiB
+[2026-04-16 05:58:29]  fedora-release-server                      noarch 43-27             updates      0.0   B
+[2026-04-16 05:58:29]    replacing fedora-release-server          noarch 43-26             updates      0.0   B
+[2026-04-16 05:58:29]  fuse-common                                x86_64 3.16.2-6.fc43     updates     38.0   B
+[2026-04-16 05:58:29]    replacing fuse-common                    x86_64 3.16.2-5.fc42     anaconda    38.0   B
+[2026-04-16 05:58:29]  fuse3                                      x86_64 3.16.2-6.fc43     updates    121.7 KiB
+[2026-04-16 05:58:29]    replacing fuse3                          x86_64 3.16.2-5.fc42     anaconda   129.7 KiB
+[2026-04-16 05:58:29]  fuse3-libs                                 x86_64 3.16.2-6.fc43     updates    277.5 KiB
+[2026-04-16 05:58:29]    replacing fuse3-libs                     x86_64 3.16.2-5.fc42     anaconda   281.5 KiB
+[2026-04-16 05:58:29]  glib2                                      x86_64 2.86.5-1.fc43     updates     15.0 MiB
+[2026-04-16 05:58:29]    replacing glib2                          x86_64 2.86.4-2.fc43     updates     15.0 MiB
+[2026-04-16 05:58:29]  glibc                                      x86_64 2.42-11.fc43      updates      6.7 MiB
+[2026-04-16 05:58:29]    replacing glibc                          x86_64 2.42-10.fc43      updates      6.7 MiB
+[2026-04-16 05:58:29]  glibc-common                               x86_64 2.42-11.fc43      updates      1.0 MiB
+[2026-04-16 05:58:29]    replacing glibc-common                   x86_64 2.42-10.fc43      updates      1.0 MiB
+[2026-04-16 05:58:29]  glibc-gconv-extra                          x86_64 2.42-11.fc43      updates      7.2 MiB
+[2026-04-16 05:58:29]    replacing glibc-gconv-extra              x86_64 2.42-10.fc43      updates      7.2 MiB
+[2026-04-16 05:58:31]  glibc-langpack-en                          x86_64 2.42-11.fc43      updates      5.7 MiB
+[2026-04-16 05:58:31]    replacing glibc-langpack-en              x86_64 2.42-10.fc43      updates      5.7 MiB
+[2026-04-16 05:58:31]  grub2-common                               noarch 1:2.12-43.fc43    updates      6.1 MiB
+[2026-04-16 05:58:31]    replacing grub2-common                   noarch 1:2.12-42.fc43    updates      6.1 MiB
+[2026-04-16 05:58:31]  grub2-pc                                   x86_64 1:2.12-43.fc43    updates     31.0   B
+[2026-04-16 05:58:31]    replacing grub2-pc                       x86_64 1:2.12-42.fc43    updates     31.0   B
+[2026-04-16 05:58:31]  grub2-pc-modules                           noarch 1:2.12-43.fc43    updates      3.2 MiB
+[2026-04-16 05:58:31]    replacing grub2-pc-modules               noarch 1:2.12-42.fc43    updates      3.2 MiB
+[2026-04-16 05:58:31]  grub2-tools                                x86_64 1:2.12-43.fc43    updates      7.7 MiB
+[2026-04-16 05:58:31]    replacing grub2-tools                    x86_64 1:2.12-42.fc43    updates      7.7 MiB
+[2026-04-16 05:58:31]  grub2-tools-minimal                        x86_64 1:2.12-43.fc43    updates      3.0 MiB
+[2026-04-16 05:58:31]    replacing grub2-tools-minimal            x86_64 1:2.12-42.fc43    updates      3.0 MiB
+[2026-04-16 05:58:31]  libblkid                                   x86_64 2.41.4-7.fc43     updates    262.4 KiB
+[2026-04-16 05:58:31]    replacing libblkid                       x86_64 2.41.3-7.fc43     updates    262.4 KiB
+[2026-04-16 05:58:31]  libcap                                     x86_64 2.76-4.fc43       updates    209.1 KiB
+[2026-04-16 05:58:31]    replacing libcap                         x86_64 2.76-3.fc43       anaconda   209.1 KiB
+[2026-04-16 05:58:31]  libcap-ng                                  x86_64 0.9.3-1.fc43      updates     69.0 KiB
+[2026-04-16 05:58:31]    replacing libcap-ng                      x86_64 0.9.2-1.fc43      updates     65.0 KiB
+[2026-04-16 05:58:31]  libfdisk                                   x86_64 2.41.4-7.fc43     updates    380.4 KiB
+[2026-04-16 05:58:31]    replacing libfdisk                       x86_64 2.41.3-7.fc43     updates    380.4 KiB
+[2026-04-16 05:58:31]  liblastlog2                                x86_64 2.41.4-7.fc43     updates     33.9 KiB
+[2026-04-16 05:58:31]    replacing liblastlog2                    x86_64 2.41.3-7.fc43     updates     33.9 KiB
+[2026-04-16 05:58:31]  libmount                                   x86_64 2.41.4-7.fc43     updates    372.7 KiB
+[2026-04-16 05:58:31]    replacing libmount                       x86_64 2.41.3-7.fc43     updates    372.7 KiB
+[2026-04-16 05:58:31]  libsmartcols                               x86_64 2.41.4-7.fc43     updates    180.5 KiB
+[2026-04-16 05:58:31]    replacing libsmartcols                   x86_64 2.41.3-7.fc43     updates    180.5 KiB
+[2026-04-16 05:58:31]  libuuid                                    x86_64 2.41.4-7.fc43     updates     37.4 KiB
+[2026-04-16 05:58:31]    replacing libuuid                        x86_64 2.41.3-7.fc43     updates     37.4 KiB
+[2026-04-16 05:58:31]  podman                                     x86_64 5:5.8.2-1.fc43    updates     47.9 MiB
+[2026-04-16 05:58:31]    replacing podman                         x86_64 5:5.8.1-1.fc43    updates     47.9 MiB
+[2026-04-16 05:58:31]  python3-cryptography                       x86_64 46.0.7-1.fc43     updates      5.6 MiB
+[2026-04-16 05:58:31]    replacing python3-cryptography           x86_64 46.0.6-1.fc43     updates      5.6 MiB
+[2026-04-16 05:58:31]  selinux-policy                             noarch 43.6-1.fc43       updates     32.0 KiB
+[2026-04-16 05:58:31]    replacing selinux-policy                 noarch 43.4-2.fc43       updates     32.0 KiB
+[2026-04-16 05:58:31]  selinux-policy-targeted                    noarch 43.6-1.fc43       updates     18.6 MiB
+[2026-04-16 05:58:31]    replacing selinux-policy-targeted        noarch 43.4-2.fc43       updates     18.5 MiB
+[2026-04-16 05:58:31]  util-linux                                 x86_64 2.41.4-7.fc43     updates      3.5 MiB
+[2026-04-16 05:58:31]    replacing util-linux                     x86_64 2.41.3-7.fc43     updates      3.5 MiB
+[2026-04-16 05:58:31]  util-linux-core                            x86_64 2.41.4-7.fc43     updates      1.5 MiB
+[2026-04-16 05:58:31]    replacing util-linux-core                x86_64 2.41.3-7.fc43     updates      1.5 MiB
+[2026-04-16 05:58:31] Installing:
+[2026-04-16 05:58:31]  kernel                                     x86_64 6.19.12-200.fc43  updates      0.0   B
+[2026-04-16 05:58:31] Installing dependencies:
+[2026-04-16 05:58:31]  kernel-core                                x86_64 6.19.12-200.fc43  updates     98.0 MiB
+[2026-04-16 05:58:31]  kernel-modules                             x86_64 6.19.12-200.fc43  updates     96.5 MiB
+[2026-04-16 05:58:31]  kernel-modules-core                        x86_64 6.19.12-200.fc43  updates     70.7 MiB
+[2026-04-16 05:58:31] 
+[2026-04-16 05:58:31] Transaction Summary:
+[2026-04-16 05:58:31]  Installing:         4 packages
+[2026-04-16 05:58:31]  Upgrading:         42 packages
+[2026-04-16 05:58:31]  Replacing:         42 packages
+[2026-04-16 05:58:31] 

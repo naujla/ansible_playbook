@@ -1,0 +1,16 @@
+total 36
+dr-xr-x---.  5 root root 4096 Apr 15 21:39 .
+dr-xr-xr-x. 18 root root  235 Apr  9 11:25 ..
+-rw-------.  1 root root  844 Apr  9 11:27 anaconda-ks.cfg
+drwx------.  3 root root   17 Apr 13 17:37 .ansible
+-rw-------.  1 root root  223 Apr 15 21:40 .bash_history
+-rw-r--r--.  1 root root   18 Jul 24  2025 .bash_logout
+-rw-r--r--.  1 root root  144 Jul 24  2025 .bash_profile
+-rw-r--r--.  1 root root  575 Jul 24  2025 .bashrc
+drwx------.  3 root root   21 Apr 15 21:39 .cache
+-rw-r--r--.  1 root root  100 Jul 24  2025 .cshrc
+-rw-r--r--.  1 root root    0 Apr 15 17:58 file1.txt
+drwx------.  2 root root   29 Apr 13 17:36 .ssh
+-rw-r--r--.  1 root root  129 Jul 24  2025 .tcshrc
+-rw-r--r--.  1 root root    0 Apr 15 17:51 test-shell.log
+-rw-------.  1 root root  532 Apr  9 13:34 .viminfo

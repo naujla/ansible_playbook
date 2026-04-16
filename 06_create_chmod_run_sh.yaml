@@ -1,0 +1,27 @@
+## https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/shell_module.html#ansible-collections-ansible-builtin-shell-module
+
+---
+ - name: Create File, Change Permission and Run Shell CMD. Which Generate A New File. 
+   hosts: all
+
+   tasks:
+   - name: Touch the same file, but add/remove some permissions
+     ansible.builtin.file:       
+       path: /home/ansible/test-shell.sh
+       state: touch
+       owner: ansible
+       group: ansible
+       mode: u+rwx,g-wx,o-rwx
+     register: shellfile
+
+   - name: Append echo output to remote file
+     ansible.builtin.shell: echo -e "#!/usr/bin/env bash\n\necho "Run Time [$(date +'%Y-%m-%d %H:%M:%S')]"\ntouch /home/ansible/file1.txt" > test-shell.sh
+     args:
+       chdir: /home/ansible/
+
+   - name: Execute the shell script
+     ansible.builtin.shell:
+       cmd: ./test-shell.sh >> ./test-shell-log.txt
+       chdir: /home/ansible/
+
+
