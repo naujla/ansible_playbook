@@ -1,0 +1,37 @@
+---
+ - name: Firewall Port Change
+   hosts: localhost
+
+   tasks:
+   - name: Install NGINX
+     ansible.builtin.yum: 
+       name: nginx
+       state: latest
+
+   - name: Ensure NGINX IS Started and Enabled At Boot
+     ansible.builtin.service:
+       name: nginx
+       state: started
+       enabled: true
+
+   - name: Open HTTP (port 80) and HTTPS (port 443) in firewalld
+     ansible.posix.firewalld:
+       service: "{{ item }}"
+       permanent: true
+       state: enabled
+       immediate: true
+     loop:
+       - http
+       - https
+
+
+   - name: Ensure NGINX IS Stopped and disabled At Boot
+     ansible.builtin.service:
+       name: nginx
+       state: stopped
+       enabled: false
+
+   - name: Install NGINX
+     ansible.builtin.yum:
+       name: nginx
+       state: absent

@@ -1,0 +1,15 @@
+## http://docs.ansible.com/projects/ansible-core/2.15/collections/ansible/builtin/user_module.html#ansible-collections-ansible-builtin-user-module
+#
+#
+#
+---
+ - name: Create Remote User
+   hosts: all
+
+   tasks:
+   - name: Add the user 'james' with a bash shell, appending the group 'admins' and 'developers' to the user's groups
+     ansible.builtin.user:
+       name: james
+       shell: /bin/bash
+       groups: ansible,root
+       append: yes

@@ -1,0 +1,16 @@
+## http://docs.ansible.com/projects/ansible-core/2.15/collections/ansible/builtin/user_module.html#ansible-collections-ansible-builtin-user-module
+#
+#
+#
+---
+ - name: Create Remote User
+   hosts: all
+
+   tasks:
+   - name: Remove the user 'johnd'
+     ansible.builtin.user:
+       name: james
+       state: absent
+       remove: yes
+
+# remove: yes --> remove home directory of the user

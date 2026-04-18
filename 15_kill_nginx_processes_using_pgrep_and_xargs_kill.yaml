@@ -1,0 +1,37 @@
+## https://docs.ansible.com/projects/ansible-core/2.15/collections/ansible/builtin/shell_module.html#ansible-collections-ansible-builtin-shell-module
+#
+#
+---
+ - name: Find the service and disable
+   hosts: all 
+
+   tasks:
+     
+   - name: Run a command that uses non-posix shell-isms (in this example /bin/sh doesn't handle redirection and wildcards together but bash does)
+     ansible.builtin.shell: pgrep nginx | xargs kill
+     args:
+       executable: /bin/bash
+
+   - name: Run a command that uses non-posix shell-isms (in this example /bin/sh doesn't handle redirection and wildcards together but bash does)
+     ansible.builtin.shell: sudo systemctl disable nginx
+     args:
+       executable: /bin/bash
+
+   - name: Run a command that uses non-posix shell-isms (in this example /bin/sh doesn't handle redirection and wildcards together but bash does)
+     ansible.builtin.shell: sudo systemctl disable nginx
+     args:
+       executable: /bin/bash
+
+   - name: Run a command that uses non-posix shell-isms (in this example /bin/sh doesn't handle redirection and wildcards together but bash does)
+     ansible.builtin.shell: sudo rm -rf /etc/nginx
+     args:
+       executable: /bin/bash
+
+   - name: Run a command that uses non-posix shell-isms (in this example /bin/sh doesn't handle redirection and wildcards together but bash does)
+     ansible.builtin.shell: sudo rm -rf /var/log/nginx
+     args:
+       executable: /bin/bash
+
+
+# Used "pgrep nginx | xargs kill" you can also use "sudo systemctl stop nginx"
+
