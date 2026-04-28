@@ -1,0 +1,51 @@
+## https://docs.ansible.com/projects/ansible/latest/command_guide/intro_adhoc.html
+
+
+Rebooting servers
+
+$ ansible atlanta -a "/sbin/reboot" -f 10 -u username --become [--ask-become-pass]
+
+
+To use a different module, pass -m for module name. For example, to use the ansible.builtin.shell module:
+
+$ ansible raleigh -m ansible.builtin.shell -a 'echo $TERM'
+
+
+Managing files
+
+$ ansible webservers -m ansible.builtin.file -a "dest=/srv/foo/a.txt mode=600"
+$ ansible webservers -m ansible.builtin.file -a "dest=/srv/foo/b.txt mode=600 owner=mdehaan group=mdehaan"
+
+
+
+Managing packages
+
+
+$ ansible webservers -m ansible.builtin.yum -a "name=acme state=latest"
+
+
+
+Managing users and groups
+
+$ ansible all -m ansible.builtin.user -a "name=foo password=<encrypted password here>"
+
+$ ansible all -m ansible.builtin.user -a "name=foo state=absent"
+
+
+Managing services
+
+$ ansible webservers -m ansible.builtin.service -a "name=httpd state=started"
+
+
+Gathering facts
+
+
+$ ansible all -m ansible.builtin.setup
+
+
+Check mode
+
+$  ansible all -m copy -a "content=foo dest=/root/bar.txt" -C
+
+
+

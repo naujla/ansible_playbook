@@ -1,0 +1,67 @@
+#Hardening for  Fedora
+
+1. Find your connection name: sudo hostnamectl set-hostname new-name (replacing new-name with your desired name)
+
+2. Set the static IP, Gateway, DNS, and change method to manual:
+Replace "enp0s3" with your connection name, and update the IP details.
+sudo nmcli con mod "enp0s3" \
+ipv4.addresses 192.168.0.23/24 \
+ipv4.gateway 192.168.0.1 \
+ipv4.dns "8.8.8.8,8.8.4.4" \
+ipv4.method manual
+
+3.  Apply the changes:
+sudo nmcli con up enps03
+
+# set  hostname
+sudo hostnamectl set-hostname <Desired-Name>
+
+
+#Install Ansible on Fedora Linux
+https://docs.ansible.com/projects/ansible/latest/installation_guide/installation_distros.html#installing-ansible-on-fedora-linux
+
+
+# Check if Ansible in installed 
+ansible --version
+
+# Check  Ansible is working. Run the following cmd on  local host
+ansible localhost -m ping
+
+#Create SSH Key-Gen 
+ssh-keygen -t rsa -b 4096  (Default File  Location - ~/.ssh/id_rsa)
+ssh-copy-id user@remote_host (Paste public key in remote server)
+
+# Inventory format can be in INI or YAML format
+http://docs.ansible.com/projects/ansible/latest/inventory_guide/intro_inventory.html#inventory-basics-formats-hosts-and-groups
+
+
+# To enable port 80 in firewalld using Ansible using ansible.posix module
+ansible-galaxy collection install ansible.posix 
+
+
+#Create a Directory name playbook inside /etc/ansible.  The playbook can be located any other  location as well. 
+Create playbook inside 
+ansible-playbook <playbook-name>.yaml 
+
+#Check For Syntax error
+ansible-playbook syntax-error  <playbook-name>.yaml
+
+
+#Change owner of the directory
+sudo chown -R ansible:ansible /etc/ansible
+
+#Ping all the host in  your  inventory
+ansible  all -m  ping
+
+#Create new Repositiory 
+echo "# ansible_playbook" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin git@github.com:naujla/ansible_playbook.git
+git push -u origin main
+
+#Ansbile ad hoc
+as small task which will not get repeated. So we donot need to create a playbook we can use adhoc. 
+example ansible all -m ping (all is the invetory or you can provide IP address)
