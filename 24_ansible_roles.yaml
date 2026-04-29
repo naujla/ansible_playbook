@@ -1,0 +1,13 @@
+# https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_loops.html
+#
+#
+#
+#
+
+
+---
+ - name: Create Multiple users and install apache
+   hosts: localhost
+   roles: 
+     - 23_ansible_loops.yaml
+     - 02_install_nginx_and_start_service.yaml

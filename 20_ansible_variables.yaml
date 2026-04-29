@@ -1,0 +1,15 @@
+---
+- name: Variable example
+  hosts: all
+  vars:
+    # Defining a simple string variable
+    greeting: "Hello World"
+    # Defining a list
+    user_list:
+      - ansible
+      - root
+  tasks:
+    - name: Print the greeting
+      ansible.builtin.debug:
+        msg: "{{ greeting }}"
+

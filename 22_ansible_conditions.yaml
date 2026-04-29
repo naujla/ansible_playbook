@@ -1,0 +1,25 @@
+##https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_conditionals.html
+#
+#
+#
+#
+
+
+---
+ - name: Verify Apache Installation Based On OS Distribution
+   hosts: all
+   
+   tasks:
+   - name: Install Apache on RedHat
+     ansible.builtin.yum:
+       name: httpd
+       state: present
+     when: ansible_os_family == "RedHat"
+
+   - name: Run tasks on Ubuntu
+     ansible.builtin.apt:
+       name: nginx
+       state: present
+     when: ansible_distribution == "Ubuntu"
+
+# variable location - ansible <localhost  or Remote IP> -m setup

@@ -1,0 +1,20 @@
+# https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_loops.html
+#
+#
+#
+#
+
+
+---
+ - name: Verify Apache Installation Based On OS Distribution
+   hosts: all
+   
+   tasks:
+   - name: Add several users
+     ansible.builtin.user:
+       name: "{{ item.name }}"
+       state: present
+       groups: "{{ item.groups }}"
+     loop:
+       - { name: 'testuser1', groups: 'wheel' }
+       - { name: 'testuser2', groups: 'root' }

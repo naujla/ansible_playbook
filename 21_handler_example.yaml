@@ -1,0 +1,31 @@
+##https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_handlers.html#handlers
+#
+#
+#
+#
+
+
+---
+ - name: Verify apache installation
+   hosts: localhost
+   vars:
+     http_port: 80
+     max_clients: 200
+   remote_user: root
+   
+   tasks:
+   - name: Ensure apache is at the latest version
+     ansible.builtin.yum:
+       name: httpd
+       state: latest
+
+   - name: Ensure apache is running
+     ansible.builtin.service:
+       name: httpd
+       state: started
+
+   handlers:
+   - name: Restart apache
+     ansible.builtin.service:
+       name: httpd
+       state: restarted
