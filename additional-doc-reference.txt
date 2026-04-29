@@ -65,3 +65,8 @@ git push -u origin main
 #Ansbile ad hoc
 as small task which will not get repeated. So we donot need to create a playbook we can use adhoc. 
 example ansible all -m ping (all is the invetory or you can provide IP address)
+
+
+#Ansible Galaxy 
+path: /etc/ansible/roles
+ansible-galaxy init <role-name>
